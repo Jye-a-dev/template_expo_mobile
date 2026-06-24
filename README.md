@@ -144,7 +144,7 @@ Build thử nghiệm (Development/Preview):
 eas build --profile preview --platform all
 ```
 4. Cấu trúc thư mục hiện tại
-Plaintext
+```Plaintext
 app_mobile/
 ├─ app/                     # Expo Router (File-based Routing)
 │  ├─ (auth)/               # Nhóm màn hình Login/Register
@@ -186,6 +186,7 @@ app_mobile/
 ├─ package.json
 ├─ tailwind.config.js       # Cấu hình NativeWind / Tailwind
 └─ README.md
+```
 Ý nghĩa chính:
 
 app/: Quản lý routing của ứng dụng, thư mục đổi tên theo URL mong muốn.
